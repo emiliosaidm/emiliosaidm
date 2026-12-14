@@ -1,29 +1,14 @@
-# ¡Hola! Soy Emilio Said Maccise 👋
+# Emilio Said Maccise
 
----
+**CTO & Co-Founder at [@Meefi-Group](https://github.com/Meefi-Group)** · Applied Mathematician & Statistician based in Mexico City.
 
-## Sobre Mí 🚀
+I build fintech products and work at the intersection of applied math, statistics, and software engineering. Outside of tech, I'm into aviation.
 
-- **Técnico en Ingeniería en Software** y estudiante de **Matemáticas Aplicadas y Ciencias de Datos**.
-- Apasionado por la tecnología, las matemáticas aplicadas y la aviación.
+### Stack
+- **Languages:** Python, Ruby, JavaScript, C++, Java
+- **Web & Frameworks:** Ruby on Rails, React, Tailwind CSS, HTML/SCSS
+- **Math & Research:** Mathematica, LaTeX
 
----
-
-## Habilidades Técnicas 🛠️
-
-Domino herramientas y lenguajes clave en el desarrollo de soluciones tecnológicas, como:
-
-- **Lenguajes de programación:** Python, Ruby, Java, C++, JavaScript.
-- **Desarrollo web:** HTML, CSS/SCSS, Tailwind CSS, Bootstrap.
-- **Herramientas avanzadas:** Mathematica, LaTeX.
-- **Frameworks y librerías:** React, Rails.
-
-Siempre estoy abierto a aprender nuevas tecnologías para optimizar procesos y crear soluciones eficientes.
-
----
-
-## Contacto 📩
-
-Si quieres hablar sobre desarrollo, tecnología financiera o compartir ideas, estaré encantado de conectar. Escríbeme a [esaid@meefi.io](mailto:esaid@meefi.io) o visítame en [LinkedIn](https://www.linkedin.com/in/emilio-said-maccise-53bb99216).
-
-¡Gracias por tu interés! Espero que encuentres algo útil e inspirador aquí. 🚀
+### Connect
+- **Email:** [esaid@meefi.io](mailto:esaid@meefi.io)
+- **LinkedIn:** [Emilio Said Maccise](https://www.linkedin.com/in/emilio-said-maccise-53bb99216)
